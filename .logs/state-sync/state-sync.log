@@ -1,0 +1,59 @@
+{"time":"2026-05-08T16:39:05.627405105-04:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"7.2.21","sandbox_id":"ij8fnoal3dffoqf0vhvl1"}
+{"time":"2026-05-08T16:39:05.627541092-04:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2026-05-08T16:39:05.62754838-04:00","level":"INFO","msg":"State sync service starting","log_file":"/home/ubuntu/.logs/state-sync/state-sync.log"}
+{"time":"2026-05-08T16:39:05.62772319-04:00","level":"INFO","msg":"Starting state sync service"}
+{"time":"2026-05-08T16:39:05.627741279-04:00","level":"INFO","msg":"Pulling initial state from S3"}
+{"time":"2026-05-08T16:39:05.627754684-04:00","level":"INFO","msg":"Pull not allowed currently, will retry when config changes"}
+{"time":"2026-05-08T16:39:05.62775902-04:00","level":"INFO","msg":"Connecting to browser","port":"9222"}
+{"time":"2026-05-08T16:39:05.640077488-04:00","level":"INFO","msg":"Found chrome://newtab/ to reuse","target_id":"5DC9B1DFC350857C30D28556F3559985"}
+{"time":"2026-05-08T16:39:05.640523069-04:00","level":"INFO","msg":"Reusing existing target for cookie sync","target_id":"5DC9B1DFC350857C30D28556F3559985"}
+{"time":"2026-05-08T16:39:05.640557338-04:00","level":"INFO","msg":"Successfully connected to browser"}
+{"time":"2026-05-08T16:39:05.640565848-04:00","level":"INFO","msg":"Syncing state to browser"}
+{"time":"2026-05-08T16:39:05.640572518-04:00","level":"INFO","msg":"Syncing cookies to browser","cookie_count":0}
+{"time":"2026-05-08T16:39:05.677048927-04:00","level":"INFO","msg":"Successfully synced cookies to browser"}
+{"time":"2026-05-08T16:39:05.677075037-04:00","level":"INFO","msg":"Successfully synced state to browser"}
+{"time":"2026-05-08T16:39:05.677080705-04:00","level":"INFO","msg":"Setting up state watchers"}
+{"time":"2026-05-08T16:39:05.677092687-04:00","level":"INFO","msg":"Starting CDP watcher"}
+{"time":"2026-05-08T16:39:05.677558203-04:00","level":"ERROR","msg":"Failed to create hidden monitoring target","error":"Hidden target cannot be created in a new window (-32602)"}
+{"time":"2026-05-08T16:39:05.677604783-04:00","level":"INFO","msg":"State watchers setup complete"}
+{"time":"2026-05-08T16:39:05.677609157-04:00","level":"INFO","msg":"Waiting for browser to stabilize after cookie sync","delay":5000000000}
+{"time":"2026-05-08T16:39:05.677625623-04:00","level":"INFO","msg":"Starting target monitoring"}
+{"time":"2026-05-08T16:39:05.720768396-04:00","level":"INFO","msg":"Handling target","target_id":"5DC9B1DFC350857C30D28556F3559985","url":"chrome://newtab/"}
+{"time":"2026-05-08T16:39:10.679847873-04:00","level":"INFO","msg":"Browser stabilization complete, cookie polling started with current state as baseline"}
+{"time":"2026-05-08T16:39:10.679947151-04:00","level":"INFO","msg":"Starting cookie polling","interval":1000000000}
+{"time":"2026-05-08T16:39:10.680007472-04:00","level":"INFO","msg":"Wrote sync ready marker","path":"/home/ubuntu/.config/state-sync/.sync-ready"}
+{"time":"2026-05-08T16:39:10.680017749-04:00","level":"INFO","msg":"State sync service started successfully"}
+{"time":"2026-05-08T16:39:10.680052145-04:00","level":"INFO","msg":"Started watching config file","path":"/home/ubuntu/.config/state-sync/state-sync-config.yaml"}
+{"time":"2026-05-08T16:43:31.499386073-04:00","level":"INFO","msg":"Handling target","target_id":"D103B13C226843F3019128B4C494BC57","url":"https://www.facebook.com/people/BritPath/61578115111831/?mibextid=wwXIfr&rdid=FRgkEALOkPos7pe9&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GhY4Pr6Ef%2F%3Fmibextid%3DwwXIfr"}
+{"time":"2026-05-08T16:43:31.682138024-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":1,"time_since_last":9223372036854775807}
+{"time":"2026-05-08T16:43:31.682487534-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:43:32.357010384-04:00","level":"INFO","msg":"Handling target","target_id":"D103B13C226843F3019128B4C494BC57","url":"https://www.facebook.com/people/BritPath/61578115111831/?mibextid=wwXIfr&rdid=FRgkEALOkPos7pe9&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GhY4Pr6Ef%2F%3Fmibextid%3DwwXIfr"}
+{"time":"2026-05-08T16:43:34.68229122-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":2,"time_since_last":3000123317}
+{"time":"2026-05-08T16:43:34.682600294-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:43:35.165141922-04:00","level":"INFO","msg":"Handling target","target_id":"5DC9B1DFC350857C30D28556F3559985","url":"chrome://newtab/"}
+{"time":"2026-05-08T16:43:35.172370416-04:00","level":"ERROR","msg":"Failed to enable DOM storage events","target_id":"5DC9B1DFC350857C30D28556F3559985","error":"No target with given id found (-32602)"}
+{"time":"2026-05-08T16:43:35.777171212-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:43:44.789193343-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:02.682640474-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":2,"time_since_last":28000313001}
+{"time":"2026-05-08T16:44:02.683245509-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:03.937223838-04:00","level":"INFO","msg":"Handling target","target_id":"D103B13C226843F3019128B4C494BC57","url":"https://www.linkedin.com/in/khalidf"}
+{"time":"2026-05-08T16:44:04.609881719-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:04.637439271-04:00","level":"INFO","msg":"Handling target","target_id":"D103B13C226843F3019128B4C494BC57","url":"https://www.linkedin.com/authwall?trk=bf&trkInfo=AQEpmwdmBfNqlwAAAZ4JVUI4WdFxrPXN872jJtTHlo1eVZMRpvdQ9yx-vgmXsNf2FfmVvEZInxZ7c2BdbpjlF3i1yn_W6cYs7uM1he1rMD89utoYh8EYHYmWBR4V9kedqa51ap4=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fkhalidf"}
+{"time":"2026-05-08T16:44:05.682928907-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":3,"time_since_last":3000243743}
+{"time":"2026-05-08T16:44:05.683877393-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:06.044952452-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:09.683099643-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":2,"time_since_last":4000134340}
+{"time":"2026-05-08T16:44:09.685056324-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:15.682976846-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":1,"time_since_last":5999825303}
+{"time":"2026-05-08T16:44:15.684229022-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:18.683178071-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":6,"time_since_last":3000163271}
+{"time":"2026-05-08T16:44:18.684327758-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:39.879891941-04:00","level":"INFO","msg":"Handling target","target_id":"D103B13C226843F3019128B4C494BC57","url":"https://buffer.com/developers/api/updates#post-updates"}
+{"time":"2026-05-08T16:44:40.683782824-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":1,"time_since_last":22000565875}
+{"time":"2026-05-08T16:44:40.684969106-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:43.684355754-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":1,"time_since_last":3000534198}
+{"time":"2026-05-08T16:44:43.685617146-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:44:47.683940396-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":9,"time_since_last":3999536731}
+{"time":"2026-05-08T16:44:47.685649935-04:00","level":"INFO","msg":"Push not allowed"}
+{"time":"2026-05-08T16:46:04.683764604-04:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":1,"time_since_last":76999782964}
+{"time":"2026-05-08T16:46:04.685516098-04:00","level":"INFO","msg":"Push not allowed"}

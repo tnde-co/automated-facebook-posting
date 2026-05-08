@@ -1,0 +1,5 @@
+{"time":"2026-05-08T10:24:47.34858541-04:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"7.2.21","sandbox_id":"unknown"}
+{"time":"2026-05-08T10:24:47.348827797-04:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2026-05-08T10:24:47.348913117-04:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2026-05-08T10:24:47.349853595-04:00","level":"INFO","msg":"Starting MCP RPC server","addr":"localhost:8350"}
+{"time":"2026-05-08T10:24:47.449495227-04:00","level":"INFO","msg":"[Server] MCP RPC server started","addr":"localhost:8350"}

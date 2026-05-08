@@ -1,0 +1,6 @@
+{"time":"2026-05-08T16:45:34.875549439-04:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"7.2.21","sandbox_id":"ij8fnoal3dffoqf0vhvl1"}
+{"time":"2026-05-08T16:45:34.875737906-04:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2026-05-08T16:45:34.875775893-04:00","level":"INFO","msg":"manus-analyze-video initialized"}
+{"time":"2026-05-08T16:46:30.567694053-04:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"7.2.21","sandbox_id":"ij8fnoal3dffoqf0vhvl1"}
+{"time":"2026-05-08T16:46:30.567771113-04:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2026-05-08T16:46:30.567777267-04:00","level":"INFO","msg":"manus-analyze-video initialized"}
